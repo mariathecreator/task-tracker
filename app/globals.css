@@ -4,7 +4,7 @@
   --background: #ffffff;
   --foreground: #171717;
 }
-
+.text-strong { color: #0f172a !important; }
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
